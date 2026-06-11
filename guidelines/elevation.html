@@ -1,0 +1,22 @@
+<!-- @dsCard group="Spacing" viewport="700x170" name="Elevation & Glow" subtitle="Soft crust-tinted shadows + accent glow" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="mocha">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--surface-app); font-family: var(--font-mono); padding: var(--space-6); display:flex; gap: 26px; align-items:center; }
+  .item { display:flex; flex-direction:column; gap: 12px; align-items:center; }
+  .box { width: 86px; height: 60px; background: var(--surface-card); border-radius: var(--radius-md); border:1px solid var(--border-subtle); }
+  .lab { font-size: 10.5px; color: var(--text-muted); }
+</style>
+</head>
+<body>
+  <div class="item"><div class="box" style="box-shadow:var(--shadow-xs)"></div><span class="lab">xs</span></div>
+  <div class="item"><div class="box" style="box-shadow:var(--shadow-sm)"></div><span class="lab">sm</span></div>
+  <div class="item"><div class="box" style="box-shadow:var(--shadow-md)"></div><span class="lab">md</span></div>
+  <div class="item"><div class="box" style="box-shadow:var(--shadow-lg)"></div><span class="lab">lg</span></div>
+  <div class="item"><div class="box" style="box-shadow:var(--shadow-xl)"></div><span class="lab">xl</span></div>
+  <div class="item"><div class="box" style="box-shadow:var(--glow-accent)"></div><span class="lab">glow</span></div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!-- @dsCard group="Spacing" viewport="700x150" name="Radii" subtitle="Soft & pillowy — xs 4px → pill" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="mocha">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--surface-app); font-family: var(--font-mono); padding: var(--space-5); display:flex; gap: 18px; align-items:flex-end; }
+  .item { display:flex; flex-direction:column; gap: 8px; align-items:center; }
+  .box { width: 72px; height: 56px; background: var(--surface-raised); border: 1px solid var(--border-default); }
+  .lab { font-size: 10.5px; color: var(--text-muted); }
+</style>
+</head>
+<body>
+  <div class="item"><div class="box" style="border-radius:var(--radius-xs)"></div><span class="lab">xs · 4</span></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-sm)"></div><span class="lab">sm · 8</span></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-md)"></div><span class="lab">md · 12</span></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-lg)"></div><span class="lab">lg · 16</span></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-xl)"></div><span class="lab">xl · 22</span></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-2xl)"></div><span class="lab">2xl · 32</span></div>
+  <div class="item"><div class="box" style="border-radius:var(--radius-pill); width:96px"></div><span class="lab">pill</span></div>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!-- @dsCard group="Brand" viewport="700x440" name="Logo & Mark" subtitle="Terminal mark · token-driven colors · blinking cursor usage" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="mocha">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--surface-app); font-family: var(--font-sans); padding: var(--space-5); display: flex; flex-direction: column; gap: 14px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+  .panel { border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--surface-card); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 18px 12px 12px; }
+  .cap { font-family: var(--font-mono); font-size: 10.5px; color: var(--text-faint); }
+  .wide { border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--surface-card); display: flex; align-items: center; justify-content: center; padding: 16px; }
+  .latte-scope { background: #eff1f5; border-color: #ccd0da; }
+  .latte-scope .cap { color: #8c8fa1; }
+  /* signature motion: the cursor blinks — inline SVG only, gated on reduced motion */
+  .lv-cursor { fill: var(--lv-cursor-fill, var(--ctp-green)); }
+  @media (prefers-reduced-motion: no-preference) {
+    .lv-cursor { animation: lv-blink var(--lv-blink-dur, 1.2s) steps(1) infinite; }
+    body[data-blink="off"] .lv-cursor { animation: none; }
+    @keyframes lv-blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+  }
+  .code { border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--surface-sunken); padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+  .code pre { margin: 0; font-family: var(--font-mono); font-size: 11.5px; line-height: 1.7; color: var(--text-body); }
+  .code .c { color: var(--ctp-overlay1); }
+  .code .k { color: var(--ctp-mauve); }
+  .code .s { color: var(--ctp-green); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="panel">
+      <svg width="84" height="84" viewBox="0 0 96 96" fill="none">
+        <rect class="lv-tile" x="4" y="4" width="88" height="88" rx="24" fill="var(--ctp-crust, #11111b)" stroke="var(--ctp-surface1, #45475a)" stroke-width="1"></rect>
+        <g transform="translate(-5 2)"><path d="M24 37 L35 48 L24 59" stroke="var(--ctp-mauve, #cba6f7)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M47 33 V57.5 Q47 63 52.5 63" stroke="var(--ctp-text, #cdd6f4)" stroke-width="6" stroke-linecap="round" fill="none"></path>
+        <path d="M58 43 L65.5 63 L73 43" stroke="var(--ctp-text, #cdd6f4)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+        <rect class="lv-cursor" x="79" y="25" width="6" height="42" rx="2" fill="var(--ctp-green, #a6e3a1)"></rect></g>
+      </svg>
+      <span class="cap">mocha · var(--ctp-*)</span>
+    </div>
+    <div class="panel latte-scope" data-theme="latte">
+      <svg width="84" height="84" viewBox="0 0 96 96" fill="none">
+        <rect class="lv-tile" x="4" y="4" width="88" height="88" rx="24" fill="var(--ctp-crust, #11111b)" stroke="var(--ctp-surface1, #45475a)" stroke-width="1"></rect>
+        <g transform="translate(-5 2)"><path d="M24 37 L35 48 L24 59" stroke="var(--ctp-mauve, #cba6f7)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M47 33 V57.5 Q47 63 52.5 63" stroke="var(--ctp-text, #cdd6f4)" stroke-width="6" stroke-linecap="round" fill="none"></path>
+        <path d="M58 43 L65.5 63 L73 43" stroke="var(--ctp-text, #cdd6f4)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+        <rect class="lv-cursor" x="79" y="25" width="6" height="42" rx="2" fill="var(--ctp-green, #a6e3a1)"></rect></g>
+      </svg>
+      <span class="cap">latte · same file, vars re-resolve</span>
+    </div>
+    <div class="panel">
+      <img src="../assets/mark-mono.svg" width="84" height="84" alt="mono mark">
+      <span class="cap">mono · one-color stamp</span>
+    </div>
+  </div>
+  <div class="wide">
+    <svg width="298" height="77" viewBox="0 0 372 96" fill="none">
+      <rect class="lv-tile" x="4" y="4" width="88" height="88" rx="24" fill="var(--ctp-crust, #11111b)" stroke="var(--ctp-surface1, #45475a)" stroke-width="1"></rect>
+      <g transform="translate(-5 2)"><path d="M24 37 L35 48 L24 59" stroke="var(--ctp-mauve, #cba6f7)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path d="M47 33 V57.5 Q47 63 52.5 63" stroke="var(--ctp-text, #cdd6f4)" stroke-width="6" stroke-linecap="round" fill="none"></path>
+      <path d="M58 43 L65.5 63 L73 43" stroke="var(--ctp-text, #cdd6f4)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+      <rect class="lv-cursor" x="79" y="25" width="6" height="42" rx="2" fill="var(--ctp-green, #a6e3a1)"></rect></g>
+      <text x="112" y="59" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="28" font-weight="600" letter-spacing="-0.5"><tspan fill="var(--ctp-text, #cdd6f4)">leleu</tspan><tspan fill="var(--ctp-mauve, #cba6f7)">vilela</tspan></text>
+    </svg>
+  </div>
+  <div class="code">
+    <pre><span class="c">/* blink the cursor — works when the SVG is inlined; keep it static in &lt;img&gt;/print */</span>
+<span class="k">@media</span> (prefers-reduced-motion: no-preference) {
+  .lv-cursor { <span class="k">animation</span>: lv-blink <span class="s">1.2s</span> steps(1) infinite; }
+  <span class="k">@keyframes</span> lv-blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+}</pre>
+  </div>
+  <div id="tweaks-root"></div>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <script type="text/babel" src="../templates/lib/tweaks-panel.jsx"></script>
+  <script type="text/babel">
+    const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+      "cursorColor": "#a6e3a1",
+      "tileShape": "squircle",
+      "blink": "calmo",
+      "cursorW": 6,
+      "cursorH": 42,
+      "cursorY": 25
+    }/*EDITMODE-END*/;
+    function LogoTweaks() {
+      const [t, setTweak] = useTweaks(TWEAK_DEFAULTS);
+      React.useEffect(() => {
+        const root = document.documentElement;
+        if (t.cursorColor === "#a6e3a1") root.style.removeProperty("--lv-cursor-fill");
+        else root.style.setProperty("--lv-cursor-fill", t.cursorColor);
+        const rx = { "squircle": 24, "suave": 12, "c\u00edrculo": 44 }[t.tileShape] ?? 24;
+        document.querySelectorAll(".lv-tile").forEach((r) => r.setAttribute("rx", rx));
+        document.body.dataset.blink = t.blink === "desligado" ? "off" : "on";
+        root.style.setProperty("--lv-blink-dur", t.blink === "r\u00e1pido" ? "0.55s" : "1.2s");
+        document.querySelectorAll(".lv-cursor").forEach((c) => {
+          c.setAttribute("width", t.cursorW);
+          c.setAttribute("height", t.cursorH);
+          c.setAttribute("y", t.cursorY ?? 63 - t.cursorH);  /* top edge — letters sit at 33–63 */
+          c.setAttribute("rx", Math.min(3, t.cursorW / 3));
+        });
+      }, [t]);
+      return (
+        <TweaksPanel>
+          <TweakSection label="Marca" />
+          <TweakColor label="Cursor" value={t.cursorColor} options={["#a6e3a1", "#cba6f7", "#fab387", "#89dceb"]} onChange={(v) => setTweak("cursorColor", v)} />
+          <TweakSlider label="Cursor · largura" value={t.cursorW} min={4} max={16} step={1} unit="px" onChange={(v) => setTweak("cursorW", v)} />
+          <TweakSlider label="Cursor · altura" value={t.cursorH} min={12} max={48} step={1} unit="px" onChange={(v) => setTweak("cursorH", v)} />
+          <TweakSlider label="Cursor · posição Y" value={t.cursorY ?? 27} min={12} max={56} step={1} unit="px" onChange={(v) => setTweak("cursorY", v)} />
+          <TweakRadio label="Forma" value={t.tileShape} options={["squircle", "suave", "c\u00edrculo"]} onChange={(v) => setTweak("tileShape", v)} />
+          <TweakRadio label="Piscar" value={t.blink} options={["calmo", "r\u00e1pido", "desligado"]} onChange={(v) => setTweak("blink", v)} />
+        </TweaksPanel>
+      );
+    }
+    ReactDOM.createRoot(document.getElementById("tweaks-root")).render(<LogoTweaks />);
+  </script>
+</body>
+</html>

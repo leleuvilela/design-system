@@ -1,0 +1,43 @@
+<!-- @dsCard group="Colors" viewport="700x180" name="Latte — Light Theme" subtitle="Same semantics under [data-theme='latte']" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="latte">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--surface-app); font-family: var(--font-sans); padding: var(--space-5); color: var(--text-strong); }
+  .top { display:flex; justify-content:space-between; align-items:center; margin-bottom: 14px; }
+  .tag { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); background: var(--surface-raised); padding: 4px 10px; border-radius: var(--radius-pill); }
+  h3 { font-family: var(--font-display); margin:0; font-size: 18px; }
+  .ramp { display:grid; grid-template-columns: repeat(9,1fr); gap:6px; margin-bottom: 12px; }
+  .chip { height: 40px; border-radius: var(--radius-sm); border:1px solid rgba(0,0,0,0.06); }
+  .accents { display:grid; grid-template-columns: repeat(9,1fr); gap:6px; }
+  .a { height: 26px; border-radius: var(--radius-xs); }
+</style>
+</head>
+<body>
+  <div class="top"><h3>Latte keeps the palette, flips the value</h3><span class="tag">data-theme="latte"</span></div>
+  <div class="ramp">
+    <div class="chip" style="background:var(--ctp-base)"></div>
+    <div class="chip" style="background:var(--ctp-mantle)"></div>
+    <div class="chip" style="background:var(--ctp-crust)"></div>
+    <div class="chip" style="background:var(--ctp-surface0)"></div>
+    <div class="chip" style="background:var(--ctp-surface1)"></div>
+    <div class="chip" style="background:var(--ctp-overlay0)"></div>
+    <div class="chip" style="background:var(--ctp-subtext0)"></div>
+    <div class="chip" style="background:var(--ctp-subtext1)"></div>
+    <div class="chip" style="background:var(--ctp-text)"></div>
+  </div>
+  <div class="accents">
+    <div class="a" style="background:var(--ctp-mauve)"></div>
+    <div class="a" style="background:var(--ctp-pink)"></div>
+    <div class="a" style="background:var(--ctp-red)"></div>
+    <div class="a" style="background:var(--ctp-peach)"></div>
+    <div class="a" style="background:var(--ctp-yellow)"></div>
+    <div class="a" style="background:var(--ctp-green)"></div>
+    <div class="a" style="background:var(--ctp-teal)"></div>
+    <div class="a" style="background:var(--ctp-blue)"></div>
+    <div class="a" style="background:var(--ctp-lavender)"></div>
+  </div>
+</body>
+</html>

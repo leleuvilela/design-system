@@ -1,0 +1,32 @@
+<!-- @dsCard group="Colors" viewport="700x180" name="Mocha — Monochrome Ramp" subtitle="Crust → Text: the dark UI scaffold" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="mocha">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--surface-app); font-family: var(--font-sans); padding: var(--space-5); }
+  .ramp { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; }
+  .sw { display: flex; flex-direction: column; gap: 6px; }
+  .chip { height: 64px; border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,0.04); }
+  .name { font-size: 10px; color: var(--text-muted); font-family: var(--font-mono); }
+  .hex { font-size: 9.5px; color: var(--text-faint); font-family: var(--font-mono); }
+</style>
+</head>
+<body>
+  <div class="ramp">
+    <div class="sw"><div class="chip" style="background:var(--ctp-crust)"></div><span class="name">crust</span><span class="hex">11111b</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-mantle)"></div><span class="name">mantle</span><span class="hex">181825</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-base)"></div><span class="name">base</span><span class="hex">1e1e2e</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-surface0)"></div><span class="name">surf0</span><span class="hex">313244</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-surface1)"></div><span class="name">surf1</span><span class="hex">45475a</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-surface2)"></div><span class="name">surf2</span><span class="hex">585b70</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-overlay0)"></div><span class="name">over0</span><span class="hex">6c7086</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-overlay1)"></div><span class="name">over1</span><span class="hex">7f849c</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-overlay2)"></div><span class="name">over2</span><span class="hex">9399b2</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-subtext0)"></div><span class="name">sub0</span><span class="hex">a6adc8</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-subtext1)"></div><span class="name">sub1</span><span class="hex">bac2de</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-text)"></div><span class="name">text</span><span class="hex">cdd6f4</span></div>
+  </div>
+</body>
+</html>

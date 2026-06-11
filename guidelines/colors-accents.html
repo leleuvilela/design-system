@@ -1,0 +1,35 @@
+<!-- @dsCard group="Colors" viewport="700x190" name="Mocha — Accents" subtitle="14 pastels; Mauve is the signature brand accent" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="mocha">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--surface-app); font-family: var(--font-sans); padding: var(--space-5); }
+  .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+  .sw { display: flex; flex-direction: column; gap: 6px; }
+  .chip { height: 56px; border-radius: var(--radius-sm); position: relative; }
+  .chip.star::after { content: "★"; position: absolute; top: 5px; right: 7px; color: var(--ctp-crust); font-size: 12px; }
+  .name { font-size: 10px; color: var(--text-muted); font-family: var(--font-mono); }
+  .hex { font-size: 9.5px; color: var(--text-faint); font-family: var(--font-mono); }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="sw"><div class="chip" style="background:var(--ctp-rosewater)"></div><span class="name">rosewater</span><span class="hex">f5e0dc</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-flamingo)"></div><span class="name">flamingo</span><span class="hex">f2cdcd</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-pink)"></div><span class="name">pink</span><span class="hex">f5c2e7</span></div>
+    <div class="sw"><div class="chip star" style="background:var(--ctp-mauve)"></div><span class="name">mauve</span><span class="hex">cba6f7</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-red)"></div><span class="name">red</span><span class="hex">f38ba8</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-maroon)"></div><span class="name">maroon</span><span class="hex">eba0ac</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-peach)"></div><span class="name">peach</span><span class="hex">fab387</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-yellow)"></div><span class="name">yellow</span><span class="hex">f9e2af</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-green)"></div><span class="name">green</span><span class="hex">a6e3a1</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-teal)"></div><span class="name">teal</span><span class="hex">94e2d5</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-sky)"></div><span class="name">sky</span><span class="hex">89dceb</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-sapphire)"></div><span class="name">sapphire</span><span class="hex">74c7ec</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-blue)"></div><span class="name">blue</span><span class="hex">89b4fa</span></div>
+    <div class="sw"><div class="chip" style="background:var(--ctp-lavender)"></div><span class="name">lavender</span><span class="hex">b4befe</span></div>
+  </div>
+</body>
+</html>

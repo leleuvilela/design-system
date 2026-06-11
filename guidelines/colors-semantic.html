@@ -1,0 +1,33 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Semantic — Surfaces & Text" subtitle="Layering tokens used by every component" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="mocha">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; background: var(--surface-app); font-family: var(--font-sans); padding: var(--space-5); display:flex; gap: var(--space-5); }
+  .col { flex: 1; }
+  .h { font-size: 10px; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--text-faint); font-family: var(--font-mono); margin-bottom: 10px; }
+  .row { display:flex; align-items:center; gap:10px; margin-bottom:7px; }
+  .box { width: 34px; height: 22px; border-radius: var(--radius-xs); border:1px solid var(--border-subtle); }
+  .tok { font-size: 11px; font-family: var(--font-mono); color: var(--text-muted); }
+  .t { margin-bottom: 6px; font-size: 14px; }
+</style>
+</head>
+<body>
+  <div class="col">
+    <div class="h">Surfaces</div>
+    <div class="row"><span class="box" style="background:var(--surface-app)"></span><span class="tok">--surface-app</span></div>
+    <div class="row"><span class="box" style="background:var(--surface-card)"></span><span class="tok">--surface-card</span></div>
+    <div class="row"><span class="box" style="background:var(--surface-raised)"></span><span class="tok">--surface-raised</span></div>
+    <div class="row"><span class="box" style="background:var(--surface-hover)"></span><span class="tok">--surface-hover</span></div>
+  </div>
+  <div class="col">
+    <div class="h">Text</div>
+    <div class="t" style="color:var(--text-strong)">Strong — headings</div>
+    <div class="t" style="color:var(--text-body)">Body — default copy</div>
+    <div class="t" style="color:var(--text-muted)">Muted — captions</div>
+    <div class="t" style="color:var(--text-faint)">Faint — placeholders</div>
+  </div>
+</body>
+</html>
